@@ -2,6 +2,12 @@
   "name": "chat-platform",
   "version": "1.0.0",
   "private": true,
-  "scripts": { "start": "node dist/index.js", "dev": "ts-node src/index.ts", "test": "jest" },
-  "dependencies": { "express": "^4.19.0" }
+  "scripts": {
+    "start": "node init && node dist/index.js",
+    "dev": "node init && ts-node src/index.ts",
+    "test": "jest"
+  },
+  "dependencies": {
+    "express": "^4.19.0"
+  }
 }
